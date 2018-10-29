@@ -1,8 +1,8 @@
-## Pages
+### Pages
 
 + [Priors for Data Pathologies](https://github.com/marketing-research/clever-randomization/wiki/Priors-for-Data-Pathologies)
 
-Helpful References
+### Helpful References
 
 + B. Clarke, *Comparing Bayes Model Averaging and Stacking when Approximation Error Cannot Be Ignored*
 + Case Study: [Identifying Bayesian Mixture Models](http://mc-stan.org/users/documentation/case-studies/identifying_mixture_models.html) by Michael Betancourt
