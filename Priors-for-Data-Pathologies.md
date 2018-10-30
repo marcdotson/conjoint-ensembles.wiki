@@ -22,22 +22,10 @@ Some general recommendations for specifying priors can be found on the [Stan Pri
 
 2. **I'd Rather Not** In this case, the respondent is averse to certain feature levels (betas take on extreme values) and whenever possible, they avoid choosing alternatives with these levels present. This is somewhat more reasonable but I don't know a good empirical estimate of the coefficient magnitude (~10000?). This could be allowed to vary by making it a parameter with a cauchy distribution, which is known to be more sensitive to the data. However, it will not capture behavior of betas with infinite magnitude.
 
+*Notes*
+
++ Priors that model this behavior: ?
+
 ## Elimination By Aspects (EBA)
 
 WIP
-
-## Respondent Quality and Fatigue
-
-WIP
-
-## Interactions
-
-WIP: Isn't this is typically taken care of in the standard HBMNL model?
-
-## IIA Violations
-
-WIP: Can we do anything about this in the form of a prior?
-
-## Bad Sample
-
-WIP: Bootstrap draws from the sample?
