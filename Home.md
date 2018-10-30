@@ -1,6 +1,7 @@
 ### Pages
 
 + [Priors for Data Pathologies](https://github.com/marketing-research/clever-randomization/wiki/Priors-for-Data-Pathologies)
++ [Theoretical Justification for Ensembles](https://github.com/marketing-research/clever-randomization/wiki/Theoretical-Justification-for-Conjoint-Ensembles)
 
 ### Helpful References
 
