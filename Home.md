@@ -8,3 +8,4 @@
 + B. Clarke, *Comparing Bayes Model Averaging and Stacking when Approximation Error Cannot Be Ignored*
 + Case Study: [Identifying Bayesian Mixture Models](http://mc-stan.org/users/documentation/case-studies/identifying_mixture_models.html) by Michael Betancourt
 + Gabry et al, [Visualization in Bayesian Workflow](https://arxiv.org/pdf/1709.01449.pdf)
++ [A principled, practical approach to choosing priors](https://arxiv.org/pdf/1403.4630.pdf)
