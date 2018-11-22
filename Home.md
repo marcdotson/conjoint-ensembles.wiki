@@ -10,3 +10,4 @@
 + Gabry et al, [Visualization in Bayesian Workflow](https://arxiv.org/pdf/1709.01449.pdf)
 + [A principled, practical approach to choosing priors](https://arxiv.org/pdf/1403.4630.pdf)
 + Aki Vehtari, [Video: Model evaluation, selection, and averaging](https://www.youtube.com/watch?v=Re-2yVd0Mqk) (includes PSIS-LOO explanation)
++ [A Kaggler's Guide to Model Stacking in Practice](http://blog.kaggle.com/2016/12/27/a-kagglers-guide-to-model-stacking-in-practice/)
